@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Build & runtime artifacts
+node_modules/
+venv/
+__pycache__/
+dist/
+.vercel/
+*.log
+*.zip
