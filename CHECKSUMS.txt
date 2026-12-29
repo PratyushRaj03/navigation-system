@@ -2,4 +2,4 @@
 
 11ba4b8a95a4d343b23960b03dac8fb3fb69015461aaa2ccf1a6a43b3a6fed43  navigation-system-source-v1.0.0.zip
 
-ac87cd2530bc239a44360a037ec293556bdb774d585bddce4a44a7351bfd33e8  navigation-system-source-v1.1.0.zip
+ac017dccc18c00137814ad27f3b4fd75b44583cb4d8da1c352a6d36d0dd05dd0  navigation-system-demo-source-v1.1.0.zip

@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://navigation-system3.vercel.app"><strong>Official Website</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-source-v1.1.0.zip"><strong>Download Source Code (v1.1.0)</strong></a>
+  <a href="https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-demo-source-v1.1.0.zip"><strong>Download Source Code (v1.1.0)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/PratyushRaj03/navigation-system/releases/tag/v1.1.0"><strong>Release Notes</strong></a>
 </p>
@@ -50,20 +50,20 @@
 
 ## Download Source Code
 
-Source files are distributed cleanly as a sanitized release archive with **no API keys, credentials, passkeys, `.env` files, `.vercel` metadata, or `node_modules`** included.
+The v1.1.0 download includes fictional sample outlets only. Source files are distributed cleanly as a sanitized release archive with **no API keys, credentials, passkeys, `.env` files, `.vercel` metadata, or `node_modules`** included.
 
 | Property | Value |
 | --- | --- |
-| **Archive** | `navigation-system-source-v1.1.0.zip` |
+| **Archive** | `navigation-system-demo-source-v1.1.0.zip` |
 | **Version** | `v1.1.0` |
-| **Size** | `212.17 KB` (`217,257` bytes) |
-| **Direct Download** | [Download navigation-system-source-v1.1.0.zip](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-source-v1.1.0.zip) |
-| **SHA256** | `ac87cd2530bc239a44360a037ec293556bdb774d585bddce4a44a7351bfd33e8` |
+| **Size** | `137.26 KB` (`140,550` bytes) |
+| **Direct Download** | [Download navigation-system-demo-source-v1.1.0.zip](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-demo-source-v1.1.0.zip) |
+| **SHA256** | `ac017dccc18c00137814ad27f3b4fd75b44583cb4d8da1c352a6d36d0dd05dd0` |
 
 ### Verify Checksum (Windows PowerShell)
 
 ```powershell
-Get-FileHash .\navigation-system-source-v1.1.0.zip -Algorithm SHA256
+Get-FileHash .\navigation-system-demo-source-v1.1.0.zip -Algorithm SHA256
 ```
 
 See [CHECKSUMS.txt](./CHECKSUMS.txt) and [CHANGELOG.md](./CHANGELOG.md) for verification details and release history.
@@ -83,9 +83,7 @@ python -m http.server 8080
 # 3. Start the hardened admin portal API server (port 8081)
 node --env-file=.env admin_server.js
 
-# 4. Run automated functional & security test suites
-node tests/test_suite.js
-node tests/security_test_suite.js
+
 ```
 
 Local ports:
