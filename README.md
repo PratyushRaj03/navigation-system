@@ -15,9 +15,9 @@
 <p align="center">
   <a href="https://navigation-system3.vercel.app"><strong>Official Website</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/PratyushRaj03/navigation-system/releases/download/v1.0.0/navigation-system-source-v1.0.0.zip"><strong>Download Source Code (v1.0.0)</strong></a>
+  <a href="https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-source-v1.1.0.zip"><strong>Download Source Code (v1.1.0)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/PratyushRaj03/navigation-system/releases/tag/v1.0.0"><strong>Release Notes</strong></a>
+  <a href="https://github.com/PratyushRaj03/navigation-system/releases/tag/v1.1.0"><strong>Release Notes</strong></a>
 </p>
 
 ---
@@ -43,7 +43,7 @@
 - **Mapping & Data**: Leaflet 1.9.4, Leaflet.markercluster 1.5.3, SheetJS (`xlsx` 0.18.5), Google Maps / OSM / TomTom / CARTO tile layers
 - **Routing & Geocoding**: TomTom Routing & Search API v1, Photon Geocoder, OpenStreetMap Nominatim
 - **Backend**: Vercel Serverless Functions (Node.js ES Modules), standalone local admin server (`admin_server.js`), HMAC-SHA256 auth, custom rate limiter & audit logger
-- **Data Storage**: RFC-4180 CSV geodatabase (`data/outlets.csv`, mirrored to `/tmp/outlets.csv` in serverless runtime)
+- **Data Storage**: RFC-4180 CSV geodatabase (`data/outlets.csv`, with optional shared Redis storage for hosted edits)
 - **Deployment**: Vercel (static frontend + Node.js serverless API + strict security headers)
 
 ---
@@ -54,16 +54,16 @@ Source files are distributed cleanly as a sanitized release archive with **no AP
 
 | Property | Value |
 | --- | --- |
-| **Archive** | `navigation-system-source-v1.0.0.zip` |
-| **Version** | `v1.0.0` |
-| **Size** | `219.15 KB` (`224,411` bytes) |
-| **Direct Download** | [Download navigation-system-source-v1.0.0.zip](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.0.0/navigation-system-source-v1.0.0.zip) |
-| **SHA256** | `11ba4b8a95a4d343b23960b03dac8fb3fb69015461aaa2ccf1a6a43b3a6fed43` |
+| **Archive** | `navigation-system-source-v1.1.0.zip` |
+| **Version** | `v1.1.0` |
+| **Size** | `212.17 KB` (`217,257` bytes) |
+| **Direct Download** | [Download navigation-system-source-v1.1.0.zip](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.1.0/navigation-system-source-v1.1.0.zip) |
+| **SHA256** | `ac87cd2530bc239a44360a037ec293556bdb774d585bddce4a44a7351bfd33e8` |
 
 ### Verify Checksum (Windows PowerShell)
 
 ```powershell
-Get-FileHash .\navigation-system-source-v1.0.0.zip -Algorithm SHA256
+Get-FileHash .\navigation-system-source-v1.1.0.zip -Algorithm SHA256
 ```
 
 See [CHECKSUMS.txt](./CHECKSUMS.txt) and [CHANGELOG.md](./CHANGELOG.md) for verification details and release history.
@@ -81,7 +81,7 @@ python -m http.server 8080
 # or: npx -y serve -l 8080 .
 
 # 3. Start the hardened admin portal API server (port 8081)
-node admin_server.js
+node --env-file=.env admin_server.js
 
 # 4. Run automated functional & security test suites
 node tests/test_suite.js
@@ -100,7 +100,7 @@ Local ports:
 
 Visit the official web app: **https://navigation-system3.vercel.app**
 
-- Public visitors can explore the interactive map, search worldwide locations, filter outlets, and calculate routes without signing in.
+- Public visitors can explore the interactive map, search local outlets and worldwide locations, filter outlets, and calculate routes without signing in.
 - Administrative dataset imports, single-store creation, and bulk exports require server-verified credentials configured via Vercel environment variables.
 
 ---

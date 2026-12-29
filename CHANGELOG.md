@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.0
+
+Updated the map, location prompt and admin interface. Added local outlet search, keyboard controls, stricter sign-in checks and improved CSV handling. Hosted edits require shared Redis storage. See REVIEW.md in the source archive for configuration.
+
 ## v1.0.0 — 2026-12-24
 
 - Initial public release of **FleetNav Pro (Navigation System)** packaged as a clean, sanitized source archive (`navigation-system-source-v1.0.0.zip`).
